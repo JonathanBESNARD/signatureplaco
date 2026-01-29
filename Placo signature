@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signature Placo – Plâtrerie & Isolation à Carcassonne</title>
+  <meta name="description" content="Signature Placo, spécialiste en cloisons, plafonds, isolation et finitions haut de gamme à Carcassonne." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #2f2f2f;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #d4af37;
+    }
+    header p {
+      font-style: italic;
+      margin-top: 10px;
+    }
+    nav {
+      background: #1f1f1f;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #d4af37;
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .contact {
+      background: #2f2f2f;
+      color: #fff;
+      padding: 50px 20px;
+    }
+    .contact a {
+      color: #d4af37;
+      text-decoration: none;
+    }
+    footer {
+      background: #1f1f1f;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+    button {
+      background: #d4af37;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Signature Placo</h1>
+  <p>Ils ne savaient pas que c’était impossible, alors ils l’ont fait</p>
+</header>
+
+<nav>
+  <a href="#presentation">Présentation</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="presentation">
+  <h2>Qui sommes-nous ?</h2>
+  <p>
+    Signature Placo est une entreprise spécialisée dans les travaux de plâtrerie,
+    cloisons, plafonds et isolation. Basés à <strong>Carcassonne</strong>, nous accompagnons
+    particuliers et professionnels avec des prestations de qualité et des finitions haut de gamme.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Nos services</h2>
+  <div class="services">
+    <div class="card">Cloisons sèches</div>
+    <div class="card">Plafonds suspendus</div>
+    <div class="card">Isolation thermique & acoustique</div>
+    <div class="card">Finitions haut de gamme</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <p>📍 11000 Carcassonne</p>
+  <p>📞 <strong>06 95 98 69 XX</strong></p>
+  <p>✉️ <a href="mailto:contact@signatureplaco.fr">contact@signatureplaco.fr</a></p>
+  <p>🌐 www.signatureplaco.fr</p>
+  <button onclick="window.location.href='mailto:contact@signatureplaco.fr'">Demander un devis</button>
+</section>
+
+<footer>
+  © 2026 Signature Placo – Tous droits réservés
+</footer>
+
+</body>
+</html>
